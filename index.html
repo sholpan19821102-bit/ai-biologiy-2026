@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Biologiy 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Биология пәнін оқытуда ЖИ қолдану арқылы ҰБТ нәтижесін арттыру</h1>
+
+<div class="grid">
+
+<div class="card">
+<h2>Оқушы туралы</h2>
+<input type="text" id="name" placeholder="Атыңды енгіз">
+<button onclick="startTest()">Тестті бастау</button>
+</div>
+
+<div class="card">
+<h2>Мұғалім панелі</h2>
+<p id="stats">Орташа балл: 0</p>
+</div>
+
+<div class="card">
+<h2>AI көмекші</h2>
+<input type="text" id="aiQuestion" placeholder="Сұрақ қой">
+<button onclick="askAI()">Сұрау</button>
+<p id="aiAnswer"></p>
+</div>
+
+</div>
+
+<div id="quiz" class="hidden">
+<h2 id="question"></h2>
+<div id="answers"></div>
+</div>
+
+<div id="result" class="hidden">
+<h2>Нәтиже</h2>
+<p id="score"></p>
+<button onclick="restart()">Қайта бастау</button>
+</div>
+
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
